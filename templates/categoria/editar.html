@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% block conteudo %}
+<h2>Editar Categoria</h2>
+<form method="post">
+    Nome: <input type="text" name="nome" value="{{ categoria.nome }}" required><br>
+    Descrição: <input type="text" name="descricao" value="{{ categoria.descricao }}"><br>
+    Status: <input type="text" name="status" value="{{ categoria.status }}"><br>
+    <input type="submit" value="Salvar">
+</form>
+<a href="{{ url_for('categoria.listar') }}">Voltar</a>
+{% endblock %}

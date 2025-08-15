@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+{% block conteudo %}
+<h2>Produtos</h2>
+<a href="{{ url_for('produto.criar') }}">Novo Produto</a>
+<table border="1">
+    <tr>
+        <th>ID</th><th>Nome</th><th>Preço</th><th>Estoque</th><th>Categoria</th><th>Ações</th>
+    </tr>
+    {% for p in produtos %}
+    <tr>
+        <td>{{ p.id }}</td>
+        <td>{{ p.nome }}</td>
+        <td>{{ p.preco }}</td>
+        <td>{{ p.estoque }}</td>
+        <td>{{ p.categoria.nome }}</td>
+        <td>
+            <a href="{{ url_for('produto.editar', id=p.id) }}">Editar</a> |
+            <a href="{{ url_for('produto.deletar', id=p.id) }}">Excluir</a>
+        </td>
+    </tr>
+    {% endfor %}
+</table>
+{% endblock %}

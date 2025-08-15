@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% block conteudo %}
+<h2>Categorias</h2>
+<a href="{{ url_for('categoria.criar') }}">Nova Categoria</a>
+<table border="1">
+    <tr>
+        <th>ID</th><th>Nome</th><th>Descrição</th><th>Status</th><th>Ações</th>
+    </tr>
+    {% for c in categorias %}
+    <tr>
+        <td>{{ c.id }}</td>
+        <td>{{ c.nome }}</td>
+        <td>{{ c.descricao }}</td>
+        <td>{{ c.status }}</td>
+        <td>
+            <a href="{{ url_for('categoria.editar', id=c.id) }}">Editar</a> |
+            <a href="{{ url_for('categoria.deletar', id=c.id) }}">Excluir</a>
+        </td>
+    </tr>
+    {% endfor %}
+</table>
+{% endblock %}
