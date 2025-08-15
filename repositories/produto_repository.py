@@ -1,5 +1,5 @@
-from loja_flask_crud.models.produto import Produto
-from loja_flask_crud.database import db
+from models.produto import Produto
+from database import db
 
 class ProdutoRepository:
     @staticmethod

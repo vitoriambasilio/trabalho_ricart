@@ -1,4 +1,4 @@
-from loja_flask_crud.database import db
+from database import db
 
 class Categoria(db.Model):
     __tablename__ = 'categorias'

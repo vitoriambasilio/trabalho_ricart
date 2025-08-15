@@ -1,6 +1,6 @@
 from flask import Blueprint, render_template, request, redirect, url_for
-from loja_flask_crud.services.produto_service import ProdutoService
-from loja_flask_crud.services.categoria_service import CategoriaService
+from services.categoria_service import CategoriaService
+from services.produto_service import ProdutoService
 
 bp_produto = Blueprint('produto', __name__, url_prefix='/produtos')
 

@@ -1,5 +1,5 @@
-from loja_flask_crud.repositories.produto_repository import ProdutoRepository
-from loja_flask_crud.models.produto import Produto
+from repositories.produto_repository import ProdutoRepository
+from models.produto import Produto
 
 class ProdutoService:
     @staticmethod

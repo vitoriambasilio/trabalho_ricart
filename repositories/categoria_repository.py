@@ -1,5 +1,5 @@
-from loja_flask_crud.models.categoria import Categoria
-from loja_flask_crud.database import db
+from models.categoria import Categoria
+from database import db
 
 class CategoriaRepository:
     @staticmethod

@@ -1,8 +1,8 @@
 from flask import Flask, render_template
-from loja_flask_crud.config import Config
-from loja_flask_crud.database import db
-from loja_flask_crud.routes.categoria_routes import bp_categoria
-from loja_flask_crud.routes.produto_routes import bp_produto
+from config import Config
+from database import db
+from routes.categoria_routes import bp_categoria
+from routes.produto_routes import bp_produto
 
 def create_app():
     app = Flask(__name__)
